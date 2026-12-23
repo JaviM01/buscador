@@ -8,9 +8,9 @@ Press **Alt+J**, start typing, and your apps, games, folders and files show up a
 
 [Leer en español](#español)
 
-![Buscador installer](instalador.png)
+![Buscador installer](installer.png)
 
-> The app's interface is currently in Spanish only. "Buscador" is Spanish for "search tool".
+> Available in English and Spanish. It follows your Windows language automatically. "Buscador" is Spanish for "search tool".
 
 ## Features
 
@@ -61,11 +61,11 @@ It won't open on top of a fullscreen game. It uses no drivers, no hooks and no c
 | Ctrl+Enter | Show it in its folder |
 | Esc | Close |
 
-To change the shortcut, right-click the icon next to the clock and choose **Cambiar atajo**.
+To change the shortcut, right-click the icon next to the clock and choose **Change shortcut**.
 
 ## Updates
 
-Right-click the icon next to the clock and choose **Buscar actualización**. Every release is signed (ECDSA P-256), and Buscador verifies the signature before installing anything.
+Right-click the icon next to the clock and choose **Check for updates**. Every release is signed (ECDSA P-256), and Buscador verifies the signature before installing anything.
 
 ## Installing
 
@@ -82,6 +82,10 @@ This repository hosts the downloads only; the source code is not published here.
 Pulsa **Alt+J**, escribe, y tus apps, juegos, carpetas y archivos aparecen mientras escribes.
 
 ### [Descargar para Windows 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
+
+![Instalador de Buscador](instalador.png)
+
+> En español y en inglés: usa solo el idioma que tengas en Windows.
 
 ## Qué hace
 
