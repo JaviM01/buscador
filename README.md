@@ -4,7 +4,7 @@
 
 Press **Alt+J**, start typing, and your apps, games, folders and files show up as you type.
 
-### [Download for Windows 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
+### [Download for Windows 10 and 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
 
 [Leer en español](#español)
 
@@ -69,7 +69,7 @@ Right-click the icon next to the clock and choose **Check for updates**. Every r
 
 ## Installing
 
-Requires 64-bit Windows 11. Windows may warn about an unknown publisher, because the installer doesn't have a commercial certificate. It asks for administrator permission to install the index service.
+Works on any version of Windows 10 or 11, 64-bit or 32-bit. Windows may warn about an unknown publisher, because the installer doesn't have a commercial certificate. It asks for administrator permission to install the index service.
 
 This repository hosts the downloads only; the source code is not published here.
 
@@ -81,7 +81,7 @@ This repository hosts the downloads only; the source code is not published here.
 
 Pulsa **Alt+J**, escribe, y tus apps, juegos, carpetas y archivos aparecen mientras escribes.
 
-### [Descargar para Windows 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
+### [Descargar para Windows 10 y 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
 
 ![Instalador de Buscador](instalador.png)
 
@@ -144,6 +144,6 @@ Clic derecho en el icono que hay junto al reloj y **Buscar actualización**. Cad
 
 ## Al instalarlo
 
-Necesita Windows 11 de 64 bits. Windows puede avisar de que el editor es desconocido, porque el instalador no lleva un certificado comercial. Pide permiso de administrador para instalar el servicio de índice.
+Funciona en cualquier Windows 10 u 11, de 64 o de 32 bits. Windows puede avisar de que el editor es desconocido, porque el instalador no lleva un certificado comercial. Pide permiso de administrador para instalar el servicio de índice.
 
 En este repositorio solo están las descargas; el código no está publicado aquí.
