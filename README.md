@@ -1,3 +1,5 @@
+<img src="icono.png" width="96" alt="Nexora Search logo">
+
 # Nexora Search
 
 **Instant search for everything on your Windows PC. Written in Rust.**
