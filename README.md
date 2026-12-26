@@ -1,16 +1,16 @@
-# Buscador
+# Nexora Search
 
 **Instant search for everything on your Windows PC. Written in Rust.**
 
 Press **Alt+J**, start typing, and your apps, games, folders and files show up as you type.
 
-### [Download for Windows 10 and 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
+### [Download for Windows 10 and 11](https://github.com/JaviM01/nexora-search/releases/latest/download/nexora-search-setup.exe)
 
 [Leer en español](#español)
 
-![Buscador installer](installer.png)
+![Nexora Search installer](installer.png)
 
-> Available in English and Spanish. It follows your Windows language automatically. "Buscador" is Spanish for "search tool".
+> Available in English and Spanish. It follows your Windows language automatically. Until version 0.4.1 it was called Buscador; if you have it, updating keeps your shortcut and history.
 
 ## Features
 
@@ -40,7 +40,7 @@ RAM figures are physical memory in use. Task Manager's "Commit size" column stay
 
 ## How it works
 
-Buscador is written entirely in Rust on top of the native Windows API, with no Electron and no web view. It has two parts:
+Nexora Search is written entirely in Rust on top of the native Windows API, with no Electron and no web view. It has two parts:
 
 - **The search bar** runs without administrator rights. It listens for the shortcut, draws the results with Direct2D and opens what you choose.
 - **The index service** reads the NTFS file table (MFT) directly instead of walking through every folder, which is why indexing takes seconds. It then follows the drive's change journal (USN) to stay current. USB sticks and drives that aren't NTFS are scanned folder by folder and watched for changes.
@@ -65,7 +65,7 @@ To change the shortcut, right-click the icon next to the clock and choose **Chan
 
 ## Updates
 
-Right-click the icon next to the clock and choose **Check for updates**. Every release is signed (ECDSA P-256), and Buscador verifies the signature before installing anything.
+Right-click the icon next to the clock and choose **Check for updates**. Every release is signed (ECDSA P-256), and Nexora Search verifies the signature before installing anything.
 
 ## Installing
 
@@ -81,11 +81,11 @@ This repository hosts the downloads only; the source code is not published here.
 
 Pulsa **Alt+J**, escribe, y tus apps, juegos, carpetas y archivos aparecen mientras escribes.
 
-### [Descargar para Windows 10 y 11](https://github.com/JaviM01/buscador/releases/latest/download/buscador-setup.exe)
+### [Descargar para Windows 10 y 11](https://github.com/JaviM01/nexora-search/releases/latest/download/nexora-search-setup.exe)
 
-![Instalador de Buscador](instalador.png)
+![Instalador de Nexora Search](instalador.png)
 
-> En español y en inglés: usa solo el idioma que tengas en Windows.
+> En español y en inglés: usa solo el idioma que tengas en Windows. Hasta la versión 0.4.1 se llamaba Buscador; si la tienes, al actualizar conservas tu atajo y tu historial.
 
 ## Qué hace
 
@@ -140,7 +140,7 @@ Para cambiar el atajo, haz clic derecho en el icono que hay junto al reloj y eli
 
 ## Actualizar
 
-Clic derecho en el icono que hay junto al reloj y **Buscar actualización**. Cada versión va firmada (ECDSA P-256) y Buscador comprueba la firma antes de instalar nada.
+Clic derecho en el icono que hay junto al reloj y **Buscar actualización**. Cada versión va firmada (ECDSA P-256) y Nexora Search comprueba la firma antes de instalar nada.
 
 ## Al instalarlo
 
